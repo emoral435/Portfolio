@@ -8,15 +8,13 @@ const page = () => {
     <section className="center-col gap-xl">
       <h1 id="main-header text-xl">My Blog</h1>
       <section className="categories">
-        {
-        articles !== null && 
-        Object.keys(articles).map(article => (
+        {Object.keys(articles).length > 0 && 
+          Object.keys(articles).map(article => (
             <ArticleListItem 
               category={article}
               articles={articles[article]}
               key={article} />
-            )
-          )
+          ))
         }
       </section>
     </section>
