@@ -1,0 +1,13 @@
+# Set PATH to include both Machine and User environment variables
+function srcpath {
+    $env:Path = [System.Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path","User")
+}
+
+# Git aliases for convenience
+function gitpush {
+    git push origin main:main
+}
+
+function gitpull {
+    git pull origin main
+}
