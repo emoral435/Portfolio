@@ -59,14 +59,25 @@ const Abridge = new Company({
   role: "Software Engineer",
   startDate: "July 2026",
   endDate: "December 2026",
-  summary: "Joined the Platform team to... [still haven't started guys! So trust, this section will pop off when I hit the ground running!]",
+  summary:
+    "Platform engineer who built a Go deployment compiler, tightened CI/CD and GCP security, and helped move CI from GitHub Actions to Buildkite.",
   achievements: [
-    "Joining the Platform team to work on infrastructure and deployment tooling"
+    "Built a Go deployment platform compiler that turns three config files into verified Helm charts, standardizing how teams ship and cutting service-owned deployment config by 87%",
+    "Cut cloud spend by 26% by centralizing CPU and memory allocation with 20% headroom",
+    "Led Platform Engineering's side of the GitHub Actions to Buildkite migration, lowering compute time 20–44% and cutting CI downtime during business hours by nearly 90%",
+    "Moved 100% of broad GCP artifact write grants to least-privilege, per-repo access, enforcing the standard with Rego policy checks in CI",
+    "Built a synthetic canary service that force-syncs ArgoCD on a schedule to continuously test the deploy pipeline, feeding production SLOs"
   ],
-  impact: "Result: waiting to start...",
+  impact:
+    "Result: standardized deployments with verified Helm charts, saved $57K/month in cloud spend, secured artifact registries with granular access controls, improved developer velocity by 35%, and validated production SLOs through synthetic canary testing.",
   technologies: [
+    "Go",
     "Terraform",
     "Kubernetes",
+    "Helm",
+    "GCP",
+    "Rego (Open Policy Agent)",
+    "BuildKite"
   ],
   redirect: "https://www.abridge.com",
   logoUrl: "/logos/abridge.png"
@@ -167,4 +178,12 @@ const DataAnalyst = new Company({
 
 const myExperience: Company[] = [Abridge, Nextdoor, Enova, Nextcloud, DataAnalyst];
 
-export { myExperience, Company };
+// General skills/tools used across all roles
+const generalSkills = [
+  "Claude",
+  "OpenAI",
+  "Cursor",
+  "Temporal"
+];
+
+export { myExperience, Company, generalSkills };
